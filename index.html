@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Ye XUE — PhiLM Lab, Sun Yat-sen University</title>
-<meta name="description" content="Ye Xue, Associate Professor at the School of Intelligent Systems Engineering, Sun Yat-sen University, PI of PhiLM Lab. Physical-field reconstruction and learning, world models, efficient computing, learning-based optimization." />
+<meta name="description" content="Ye Xue leads PhiLM Lab at Sun Yat-sen University. Her research focuses on sparse representations and intelligent optimization, with applications in imaging, wireless networks, and autonomous sensing." />
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -25,11 +25,10 @@
 
 <main class="wrap">
 
-  <h1 class="page-title">Ye XUE <span class="zh">薛烨</span></h1>
-
-  <div class="hero">
-    <img src="profile.jpg" alt="Ye Xue" />
+  <div class="hero profile">
+    <img src="profile.jpg" width="300" height="400" alt="Ye Xue" />
     <div>
+      <h1 class="page-title">Ye XUE <span class="zh" lang="zh">薛烨</span></h1>
       <div class="role">Associate Professor, Ph.D. Advisor</div>
       <p class="affil">
         <a href="https://ise.sysu.edu.cn/" target="_blank" rel="noopener">School of Intelligent Systems Engineering</a><br />
@@ -37,11 +36,12 @@
         Email: <a href="mailto:xuey57@mail.sysu.edu.cn">xuey57@mail.sysu.edu.cn</a><br />
         PI of <b>PhiLM Lab</b> &mdash; <em>towards a more physical AI for a more open world</em>
       </p>
-      <div class="links">
-        <a class="btn" href="https://scholar.google.com.hk/citations?user=7A6ybEQAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
-        <a class="btn" href="https://github.com/yokoxue" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn" href="publications.html">Publications</a>
-        <a class="btn" href="Group.html">Group</a>
+      <div class="profile-links">
+        <a href="https://scholar.google.com.hk/citations?user=7A6ybEQAAAAJ&amp;hl=en">Google Scholar</a>
+        <a href="https://github.com/yokoxue">GitHub</a>
+        <a href="publications.html">Publications</a>
+        <a href="Group.html">Group</a>
+        <a href="#openings">Join the group</a>
       </div>
     </div>
   </div>
@@ -57,9 +57,166 @@
   </p>
   <p>
     I lead <b>PhiLM Lab</b> (Physical-field Interpretable Learning and Modeling).
-    Our research spans physical-field reconstruction and learning, world models, sparse/efficient AI and
-    deployment, and learning-based optimization for real-world decisions.
+    My research focuses on <b>sparse representations and intelligent optimization</b> and their <b>applications to decision-making in the invisible physical world</b>.
+   
   </p>
+
+  <div id="selected">
+    <nav class="area-links" aria-label="Selected work by research area">
+      <a href="#decisions">Intelligent Decision-Making</a>
+      <a href="#fields">Physical Field Reconstruction</a>
+      <a href="#theory">Theory and Methods</a>
+    </nav>
+    <section class="work-area" id="decisions">
+      <h2>Intelligent Decision-Making</h2>
+      <div class="work-grid">
+        <article class="work">
+          <button type="button" class="preview film" data-view="film" aria-label="Play flight video — Drone flight, signal maps, error curve and flight path">
+            <img src="figures/earms.webp" alt="Drone flight, signal maps, error curve and flight path" loading="eager" /><span class="play-mark" aria-hidden="true">▶ &nbsp;2:06</span>
+          </button>
+          <div class="work-body">
+            <div class="work-venue">arXiv preprint · 2026 <span class="work-links"><a href="https://arxiv.org/abs/2612.36877">Preprint</a> &middot; <button type="button" class="flight-link" data-view="film">Flight video</button></span></div>
+            <h3><a href="https://arxiv.org/abs/2612.36877">EARMS: Exploring Unknown Radio Fields via 3DGS-Guided Active Data Acquisition</a></h3>
+            <p class="byline">Zijun Che, Junning Liang, Jiashen Chen, Xiaobo Liu, Chao Shen, Ximin Lyu, and <b>Ye Xue</b><sup>†</sup></p>
+            <p>EARMS explores unknown radio environments by closing the loop between active data collection and online radio field reconstruction. An asynchronous edge–cloud system updates a 3D Gaussian splatting (3DGS) model as the drone flies and uses it to select the next measurement location. Flight tests on a live 5G network validated the loop under non-line-of-sight (NLoS) conditions using a custom drone platform for multimodal sensing and data collection.</p>
+          </div>
+        </article>
+        <article class="work">
+          <a class="preview still" data-view="still" href="figures/robust-network.webp" aria-label="Enlarge figure — A generative network simulator paired with a stochastic optimizer">
+            <img src="figures/robust-network.webp" alt="A generative network simulator paired with a stochastic optimizer" loading="eager" />
+          </a>
+          <div class="work-body">
+            <div class="work-venue">IEEE TWC · 2025 <span class="work-links"><a href="https://doi.org/10.1109/TWC.2025.3551316">Paper</a></span></div>
+            <h3><a href="https://doi.org/10.1109/TWC.2025.3551316">Robust Network Optimization by Deep Generative Models and Stochastic Optimization</a></h3>
+            <p class="byline">Shutao Zhang, <b>Ye Xue</b><sup>†</sup>, Zhiwei Tang, Hao Wang, Chao Shen, Qingjiang Shi, and Tsung-Hui Chang</p>
+            <p>A deep generative network simulator models how cellular performance varies across locations and over time. A stochastic optimizer evaluates candidate antenna configurations across these simulated conditions to find settings that maintain coverage as network conditions change.</p>
+          </div>
+        </article>
+        <article class="work">
+          <a class="preview still" data-view="still" href="figures/pci.webp" aria-label="Enlarge figure — Seven neighboring cells with base stations and user devices">
+            <img src="figures/pci.webp" alt="Seven neighboring cells with base stations and user devices" loading="eager" />
+          </a>
+          <div class="work-body">
+            <div class="work-venue">IEEE TSP · 2025 <span class="work-links"><a href="https://doi.org/10.1109/TSP.2025.3604409">Paper</a></span></div>
+            <h3><a href="https://doi.org/10.1109/TSP.2025.3604409">Relaxation-free Min-k-partition for PCI Assignment in 5G Networks</a></h3>
+            <p class="byline">Yeqing Qiu, Chengpiao Huang, <b>Ye Xue</b><sup>†</sup>, Zhipeng Jiang, Qingjiang Shi, Dong Zhang, and Zhi-Quan Luo</p>
+            <p>A relaxation-free algorithm tackles physical cell identifier (PCI) assignment in 5G networks as a minimum <i>k</i>-partition problem. Each group of cells reuses one PCI. Optimizing the discrete partition directly minimizes the total conflict weight among cells that share an identifier.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="work-area" id="fields">
+      <h2>Physical Field Reconstruction</h2>
+      <div class="work-grid">
+        <article class="work">
+          <a class="preview still" data-view="still" href="figures/pc-tgs.webp" aria-label="Enlarge figure — Point cloud and propagation between a base station and a receiver">
+            <img src="figures/pc-tgs.webp" alt="Point cloud and propagation between a base station and a receiver" loading="lazy" />
+          </a>
+          <div class="work-body">
+            <div class="work-venue">IEEE TWC · 2026 <span class="work-links"><a href="https://doi.org/10.1109/TWC.2026.3696997">Paper</a> &middot; <a href="https://yeehengwang.github.io/Point-Cloud-Assisted-Wireless-Physical-Field-Learning/">Project</a> &middot; <a href="https://github.com/chenjiadie/PC-TGS">Code</a></span></div>
+            <h3><a href="https://doi.org/10.1109/TWC.2026.3696997">Point-Cloud-Assistant Localized Statistical Channel Prediction by Tangent Gaussian Splatting</a></h3>
+            <p class="byline"><b>Ye Xue</b>, Yiheng Wang, Xinhua Shao, Qi Yan, Shutao Zhang, and Tsung-Hui Chang</p>
+            <p>PC-TGS predicts how received power varies by direction at locations with no radio measurements. Tangent Gaussian splatting combines LiDAR surface geometry with beam measurements to estimate local angular power spectra. In one prediction task, adding the full point cloud reduced mean absolute error from 8.44 to 7.45 dB.</p>
+          </div>
+        </article>
+        <article class="work">
+          <a class="preview still" data-view="still" href="figures/radcloudsplat.webp" aria-label="Enlarge figure — Point clouds and estimated scatterers from two viewpoints">
+            <img src="figures/radcloudsplat.webp" alt="Point clouds and estimated scatterers from two viewpoints" loading="lazy" />
+          </a>
+          <div class="work-body">
+            <div class="work-venue">IEEE INFOCOM · 2026 <span class="work-links"><a href="https://doi.org/10.1109/INFOCOM59046.2026.11571385">Paper</a> &middot; <a href="https://yeehengwang.github.io/Point-Cloud-Assisted-Wireless-Physical-Field-Learning/">Project</a> &middot; <a href="https://github.com/yeehengwang/RadCloudSplat">Code</a></span></div>
+            <h3><a href="https://doi.org/10.1109/INFOCOM59046.2026.11571385">RadCloudSplat: Scatterer-Driven 3D Gaussian Splatting with Point-Cloud Priors for Radiomap Extrapolation</a></h3>
+            <p class="byline">Yiheng Wang, <b>Ye Xue</b><sup>†</sup>, Shutao Zhang, Hongmiao Fan, and Tsung-Hui Chang</p>
+            <p>RadCloudSplat extrapolates radio maps beyond the surveyed area. It uses a 3D point cloud to locate virtual scatterers and models their contributions to received power through 3D Gaussian splatting. This links signal predictions outside the measurement region to the geometry of the surrounding scene.</p>
+          </div>
+        </article>
+        <article class="work">
+          <a class="preview still" data-view="still" href="figures/multi-grid.webp" aria-label="Enlarge figure — Radio paths shared by neighboring receiver locations">
+            <img src="figures/multi-grid.webp" alt="Radio paths shared by neighboring receiver locations" loading="lazy" />
+          </a>
+          <div class="work-body">
+            <div class="work-venue">IEEE TWC · 2025 <span class="work-links"><a href="https://doi.org/10.1109/TWC.2025.3547705">Paper</a></span></div>
+            <h3><a href="https://doi.org/10.1109/TWC.2025.3547705">GNN-based Structured Bayesian Inference for Multi-grid Localized Statistical Channel Modeling</a></h3>
+            <p class="byline">Yiheng Wang<sup>*</sup>, <b>Ye Xue</b><sup>*†</sup>, Shutao Zhang, and Tsung-Hui Chang</p>
+            <p>A graph neural network (GNN) connects receiver locations that share propagation paths. Structured Bayesian inference uses those connections to estimate angular power spectra jointly across multiple grid points, allowing measurements at one location to inform channel estimates at neighboring locations.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="work-area" id="theory">
+      <h2>Theory and Methods</h2>
+      <div class="work-grid">
+        <article class="work">
+          <a class="preview still" data-view="still" href="figures/dogrot.webp" aria-label="Enlarge MRI reconstructions before and after DogRot">
+            <img src="figures/dogrot.webp" alt="MRI reconstructions at 30% sampling. Each pair shows ADMM alone on the left and ADMM with DogRot on the right." loading="lazy" />
+          </a>
+          <div class="work-body">
+            <div class="work-venue">ICLR 2027 · Accepted <span class="work-links"><a href="https://openreview.net/pdf?id=SkNFrd2GPO">Paper</a> &middot; <a href="https://openreview.net/forum?id=SkNFrd2GPO">OpenReview</a></span></div>
+            <h3><a href="https://openreview.net/pdf?id=SkNFrd2GPO">Mitigating Severe Ill-Conditioning in Sparse Signal Recovery via Random Gaussian Rotation</a></h3>
+            <p class="byline">Cheng-Jie Zhao, <b>Ye Xue</b><sup>†</sup>, Xiaonan Chen, Xinhao Li, Guangxu Zhu, and Qingjiang Shi</p>
+            <p>DogRot separates support detection from amplitude estimation in severely ill-conditioned sparse recovery. A random Gaussian rotation helps distinguish active components when sensing matrix columns are nearly parallel. The original sensing matrix then determines their amplitudes. The MRI example compares ADMM with and without DogRot at 30% sampling.</p>
+          </div>
+        </article>
+        <article class="work">
+          <a class="preview still" data-view="still" href="figures/lp-norms.webp" aria-label="Enlarge figure — Unit contours for different choices of p">
+            <img src="figures/lp-norms.webp" alt="Unit contours for different choices of p" loading="lazy" />
+          </a>
+          <div class="work-body">
+            <div class="work-venue">UAI · 2020 <span class="work-links"><a href="https://proceedings.mlr.press/v124/shen20a.html">Paper</a></span></div>
+            <h3><a href="https://proceedings.mlr.press/v124/shen20a.html">Complete Dictionary Learning via &#8467;<sub>p</sub>-norm Maximization</a></h3>
+            <p class="byline">Yifei Shen<sup>*</sup>, <b>Ye Xue</b><sup>*</sup>, Jun Zhang, Khaled B. Letaief, and Vincent K. N. Lau</p>
+            <p>For complete dictionary learning, the analysis establishes how many noisy samples suffice to recover a dictionary by maximizing an ℓ<sub>p</sub> norm. It quantifies how the recovery guarantee depends on the exponent <i>p</i> and the noise level, giving a theoretical basis for choosing the objective.</p>
+          </div>
+        </article>
+        <article class="work">
+          <a class="preview still" data-view="still" href="figures/hrp-landscape.webp" aria-label="Enlarge figure — Sparse coding objective on the sphere at two sample sizes">
+            <img src="figures/hrp-landscape.webp" alt="Sparse coding objective on the sphere at two sample sizes" loading="lazy" />
+          </a>
+          <div class="work-body">
+            <div class="work-venue">IEEE TSP · 2021 <span class="work-links"><a href="https://doi.org/10.1109/TSP.2021.3093769">Paper</a></span></div>
+            <h3><a href="https://doi.org/10.1109/TSP.2021.3093769">Efficient Sparse Coding using Hierarchical Riemannian Pursuit</a></h3>
+            <p class="byline"><b>Ye Xue</b>, Vincent K. N. Lau, and Songfu Cai</p>
+            <p>Hierarchical Riemannian Pursuit (HRP) splits sparse dictionary recovery into two stages. The first searches the unit sphere for an approximate dictionary direction. The second refines that estimate on a tangent space, exploiting the local geometry of the sparse coding objective.</p>
+          </div>
+        </article>
+        <article class="work">
+          <a class="preview still" data-view="still" href="figures/ros.webp" aria-label="Enlarge figure — Graph neural network optimization and sampling">
+            <img src="figures/ros.webp" alt="Graph neural network optimization and sampling" loading="lazy" />
+          </a>
+          <div class="work-body">
+            <div class="work-venue">ICML · 2025 <span class="work-links"><a href="publications.html#ros">Publication</a></span></div>
+            <h3><a href="publications.html#ros">ROS: A GNN-based Relax-Optimize-and-Sample Framework for Max-k-Cut Problems</a></h3>
+            <p class="byline">Yeqing Qiu, <b>Ye Xue</b><sup>†</sup>, Akang Wang, Yiheng Wang, Qingjiang Shi, and Zhi-Quan Luo</p>
+            <p>ROS solves Max-<i>k</i>-Cut by combining graph neural networks with randomized sampling. The network optimizes a continuous relaxation, then a sampler converts the solution into discrete partitions that aim to maximize the weight of edges crossing between groups. Experiments covered graphs with up to 20,000 nodes.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <p class="smallnote"><sup>*</sup> Equal contribution &nbsp; <sup>†</sup> Corresponding author &nbsp; · &nbsp;
+      <a href="publications.html">All publications and selected patents</a></p>
+  </div>
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-bar"><strong id="viewer-title"></strong>
+      <form method="dialog"><button aria-label="Close preview" autofocus>×</button></form>
+    </div>
+    <div class="viewer-media"></div>
+  </dialog>
+  <script src="viewer.js" defer></script>
+
+  <h2 id="openings">Join PhiLM Lab</h2>
+  <p>I welcome inquiries throughout the year from prospective Ph.D. and master’s students, postdoctoral researchers,
+    research assistants, and interns.</p>
+  <p>Our projects draw on probability, linear algebra, optimization, and machine learning.
+    Some students work on recovery guarantees for signal models. Others build algorithms and
+    test them on measurements from cellular networks. I welcome applicants who enjoy either kind of work.</p>
+  <div class="note">
+    <p><b>How to apply</b></p>
+    <p>Email <a href="mailto:xuey57@mail.sysu.edu.cn">xuey57@mail.sysu.edu.cn</a> with the subject
+      <code>Apply-Name-Position-StartTime</code>. Include your CV, transcripts, and an example of your work.
+      A paper, course project, code repository, or demo is welcome. Links to GitHub or a personal website are optional.
+      I’d like to hear what you did yourself,
+      how you checked the result, and what question you would pursue next.</p>
+  </div>
 
   <h2>Education</h2>
   <ul class="rows">
@@ -68,7 +225,7 @@
         <span class="row-title">Ph.D. in Electronic and Computer Engineering</span>
         <span class="row-when">Sep. 2017 – Nov. 2022</span>
       </div>
-      <div class="row-sub">Hong Kong University of Science and Technology (HKUST)</div>
+      <div class="row-sub">The Hong Kong University of Science and Technology (HKUST)</div>
     </li>
     <li>
       <div class="row-head">
@@ -100,158 +257,28 @@
     </li>
   </ul>
 
-  <h2>Research</h2>
-  <p class="page-lede">
-    <b>PhiLM Lab</b> works on teaching AI to understand the physical world beyond shape, going from physical-field modeling
-    to autonomous decision-making. Our work is organized into three directions, from representation to
-    efficient computation to decisions, with radio environments as the main testbed.
-  </p>
-
-  <div class="areas">
-    <div class="area">
-      <h3>01 Modeling &amp; Generation: Physical-Field World Models <span class="tag">3DGS</span><span class="tag">Diffusion</span></h3>
-      <p>
-        Physically grounded, data-driven models of radio/EM environments that fuse geometry and materials
-        (BIM, point clouds, maps), contextual signals (vision/language, IMU, GNSS), and RF measurements. We combine neural representations (3DGS/NeRF variants, diffusion/energy models, GNNs,
-        neural operators such as FNO/DeepONet/GNO) with physical consistency, constitutive relations,
-        and structured sparsity/low-rank priors. The models support editable inversion, uncertainty
-        quantification, and active re-measurement for localized statistical channel modeling and
-        environment-aware communication.
-      </p>
-    </div>
-
-    <div class="area">
-      <h3>02 Efficient Computing &amp; Deployment: Sparse and Efficient AI <span class="tag">CUDA</span><span class="tag">Compression</span><span class="tag">FPGA</span></h3>
-      <p>
-        Structured sparsity, low-rank, and tensorization across data/features/models/gradients with unified
-        compression and distillation for edge–cloud collaboration and federated training. AI infra and HW/SW
-        co-acceleration (CPU/GPU/CUDA/FPGA) enable efficient inference and reliable on-device deployment of
-        field models and decision policies.
-      </p>
-    </div>
-
-    <div class="area">
-      <h3>03 Tasks &amp; Decisions: Learning-based Optimization (L2O) <span class="tag">GNN</span><span class="tag">RL</span></h3>
-      <p>
-        Differentiable, learning-augmented solvers (RL/GNN/neural combinatorial optimization) operating on the
-        learned world model for constrained decisions: UAV sensing plans, site placement, beam/power/spectrum allocation, and
-        routing/formation planning. We pursue feasibility guarantees, learned warm-starts, fast cross-scenario
-        adaptation, and edge/federated execution for real-time, certifiable decisions.
-      </p>
-    </div>
-
-
-
-  <h2 id="openings">Current Openings</h2>
-  <div class="note">
-    <p><em>
-      We recruit Postdoc Fellows / Ph.D. / Master / Research Assistants / Interns with strengths in
-      <b>MATH</b> (optimization, probability, geometry), <b>AI</b> (deep/graph/generative modeling, 3DGS/NeRF,
-      neural operators), or <b>SYSTEMS</b> (C++/CUDA/FPGA, robotics, UAV, wireless).
-      We value curiosity, hands-on ability, reproducibility, and cross-disciplinary collaboration.
-    </em></p>
-  </div>
-  <ul class="tight">
-    <li>Positions: Postdoc Fellow, Ph.D., Master, Research Assistants (rolling).</li>
-    <li>Application: CV, transcripts, representative work (papers / code / demos / competitions); optional personal site or GitHub.</li>
-    <li>Email subject: <code>Apply-Name-Position-StartTime</code></li>
-  </ul>
-
-  <hr class="sep" />
-
-  <h2>Selected Recent Publications</h2>
-  <ol class="pubs">
-    <li><p><span class="tag">Wireless WM</span><span class="tag">3DGS</span><b>Y. Xue</b>, Y. Wang, X. Shao, Q. Yan, S. Zhang, and T.-H. Chang,
-      &ldquo;Point-Cloud-Assistant Localized Statistical Channel Prediction by Tangent Gaussian Splatting,&rdquo;
-      <span class="venue">IEEE Transactions on Wireless Communications</span>, vol. 25, pp. 17816–17830, 2026.
-      <span class="meta">doi: 10.1109/TWC.2026.3696997 &middot; <a href="https://github.com/chenjiadie/PC-TGS" target="_blank" rel="noopener">[Project Page]</a></span></p></li>
-
-    <li><p><span class="tag">Wireless WM</span><span class="tag">Channel Modeling</span>Xinyu Qin, Qi Yan, Shutao Zhang, Bingsheng Peng,
-      <b>Ye Xue</b><sup>†</sup>, and Tsung-Hui Chang,
-      &ldquo;A Measurement Report Data-Driven Framework for Localized Statistical Channel Modeling,&rdquo;
-      <span class="venue">IEEE Transactions on Mobile Computing</span>, 2026.
-      <span class="meta">doi: 10.1109/TMC.2026.3667749</span></p></li>
-
-    <li><p><span class="tag">Wireless WM</span><span class="tag">Radiance Field</span>Bingsheng Peng, Shutao Zhang, Xi Zheng, Xinyu Qin,
-      <b>Ye Xue</b><sup>†</sup>, and Tsung-Hui Chang,
-      &ldquo;RF-LSCM: Pushing Radiance Fields to Multi-Domain Localized Statistical Channel Modeling for
-      Cellular Network Optimization,&rdquo;
-      <span class="venue">IEEE Transactions on Mobile Computing</span>, accepted Mar. 2026.</p></li>
-
-    <li><p><span class="tag">Wireless WM</span><span class="tag">3DGS</span>Yiheng Wang, <b>Ye Xue</b><sup>†</sup>, Shutao Zhang, and Tsung-Hui Chang,
-      &ldquo;RadCloudSplat: Scatterer-Driven 3D Gaussian Splatting with Point-Cloud Priors for Radiomap
-      Extrapolation,&rdquo; <span class="venue">IEEE INFOCOM 2026</span>.
-      <span class="meta"><a href="https://github.com/yeehengwang/RadCloudSplat" target="_blank" rel="noopener">[Project Page]</a></span></p></li>
-
-    <li><p><span class="tag">L2O</span>Xuanhao Pan<sup>*</sup>, Chenguang Wang<sup>*</sup>, Chaolong Ying,
-      <b>Ye Xue</b>, and Tianshu Yu,
-      &ldquo;Beyond the Heatmap: A Rigorous Evaluation of Component Impact in MCTS-Based TSP Solvers,&rdquo;
-      <span class="venue">ICLR 2026</span>.</p></li>
-
-    <li><p><span class="tag">L2O</span>Yeqing Qiu, <b>Ye Xue</b><sup>†</sup>, Akang Wang, Yiheng Wang,
-      Qingjiang Shi, and Zhi-Quan Luo,
-      &ldquo;ROS: A GNN-based Relax-Optimize-and-Sample Framework for Max-k-Cut Problems,&rdquo;
-      <span class="venue">International Conference on Machine Learning (ICML 2025)</span>.</p></li>
-
-    <li><p><span class="tag">Wireless WM</span><span class="tag">Channel Modeling</span>Yiheng Wang<sup>*</sup>, <b>Ye Xue</b><sup>*†</sup>,
-      Shutao Zhang, and Tsung-Hui Chang,
-      &ldquo;GNN-based Structured Bayesian Inference for Multi-grid Localized Statistical Channel Modeling,&rdquo;
-      <span class="venue">IEEE Transactions on Wireless Communications</span>, 2025.
-      <span class="meta">doi: 10.1109/TWC.2025.3547705</span></p></li>
-
-    <li><p><span class="tag">L2O</span><span class="tag">Generative</span>Shutao Zhang, <b>Ye Xue</b><sup>†</sup>, Zhiwei Tang, Hao Wang,
-      Chao Shen, Qingjiang Shi, and Tsung-Hui Chang,
-      &ldquo;Robust Network Optimization by Deep Generative Models and Stochastic Optimization,&rdquo;
-      <span class="venue">IEEE Transactions on Wireless Communications</span>, 2025.
-      <span class="meta">doi: 10.1109/TWC.2025.3551316</span></p></li>
-
-    <li><p><span class="tag">L2O</span>Yeqing Qiu, Chengpiao Huang, <b>Ye Xue</b><sup>†</sup>, Zhipeng Jiang,
-      Qingjiang Shi, Dong Zhang, and Zhi-Quan Luo,
-      &ldquo;Relaxation-free Min-k-partition for PCI Assignment in 5G Networks,&rdquo;
-      <span class="venue">IEEE Transactions on Signal Processing</span>, 2025.
-      <span class="meta">doi: 10.1109/TSP.2025.3604409</span></p></li>
-
-    <li><p><span class="tag">L2O</span>Yeqing Qiu, <b>Ye Xue</b><sup>†</sup>, Zhipeng Jiang, and Qingjiang Shi,
-      &ldquo;Relaxed Gradient Projection for PCI Assignment in 5G Network,&rdquo;
-      <span class="venue">The 14th IEEE/CIC International Conference on Communications in China (ICCC 2025)</span>.</p></li>
-
-    <li><p><span class="tag">Wireless WM</span><span class="tag">Channel Modeling</span>Xinyu Qin, Shutao Zhang, Bingsheng Peng,
-      <b>Ye Xue</b><sup>†</sup>, Chao Shen, Qiliang Xie, Yuk Ngai Lee, and Tsung-Hui Chang,
-      &ldquo;A Deep Learning Framework for Large-Scale Localized Statistical Channel Modeling,&rdquo;
-      <span class="venue">IEEE GLOBECOM 2025 Workshop</span>.</p></li>
-
-    <li><p><span class="tag">Wireless WM</span><span class="tag">Multimodal</span>Yiheng Wang, Shutao Zhang, <b>Ye Xue</b><sup>†</sup>,
-      and Tsung-Hui Chang,
-      &ldquo;Multi-Modal Neural Radio Radiance Field for Localized Statistical Channel Modelling,&rdquo;
-      <span class="venue">IEEE GLOBECOM 2025 Workshop</span>.</p></li>
-  </ol>
-  <p class="smallnote">
-    [<sup>*</sup> equal contribution, <sup>†</sup> corresponding author] &nbsp;
-    <a href="publications.html">Full list of publications</a>.
-  </p>
-
-  <h2>Funding</h2>
+  <h2>Funding and Project Topics</h2>
   <ul class="rows">
     <li>
       <div class="row-head">
         <span class="row-title">NSFC General Program</span>
         <span class="row-when">2027 – 2030</span>
       </div>
-      <div class="row-sub">Digital-twin methods for radio environments and their application to cooperative interference optimization in dense networks &middot; <span class="role">PI</span></div>
+      <div class="row-sub">Interference management in dense wireless networks &middot; <span class="role">PI</span></div>
     </li>
     <li>
       <div class="row-head">
         <span class="row-title">Enterprise Collaboration Project</span>
         <span class="row-when">2026 – 2027</span>
       </div>
-      <div class="row-sub">RF-3DGS grid-free electromagnetic foundation model &middot; <span class="role">PI</span></div>
+      <div class="row-sub">Radio propagation modeling &middot; <span class="role">PI</span></div>
     </li>
     <li>
       <div class="row-head">
         <span class="row-title">Shenzhen Natural Science Foundation, Youth Project (Class C)</span>
         <span class="row-when">2026 – 2028</span>
       </div>
-      <div class="row-sub">Key technologies of multi-source multi-modal intelligent channel modeling for wireless network optimization &middot; <span class="role">PI</span></div>
+      <div class="row-sub">Wireless channel modeling for network optimization &middot; <span class="role">PI</span></div>
     </li>
     <li>
       <div class="row-head">
@@ -339,22 +366,7 @@
     </li>
   </ul>-->
 
-  <h2>Honors and Awards</h2>
-  <ul class="tight">
-    <li>Specific Talent, Shenzhen &ldquo;Pengcheng Peacock Program,&rdquo; 2023.</li>
-    <li>Postgraduate Studentship, Hong Kong University of Science and Technology (HKUST), 2017.</li>
-    <li>First Prize, Excellent Undergraduate Thesis of Jiangsu Province, 2017 (one of 5 awardees across SEU).</li>
-    <li>Baosteel Scholarship, 2016.</li>
-    <li>Microsoft Research Asia Young Scholar Award, 2015 (one of 32 awardees across Mainland China).</li>
-    <li>RoboCup Kidsize, National Level, 2nd/3rd Place, 2015.</li>
-  </ul>
-
-  <h2>Academic Service</h2>
-  <ul class="tight">
-    <li><b>Session Chair</b> &mdash; International Workshop on Mathematical Issues in Information Sciences, Shenzhen, 2022.</li>
-    <li><b>Program Committee</b> &mdash; DTMS 2023, International Workshop on Digital Twin-Empowered Mobile Networks,
-      Systems and Applications (co-located with MobiSys), Helsinki, Finland.</li>
-  </ul>
+  
 
 </main>
 

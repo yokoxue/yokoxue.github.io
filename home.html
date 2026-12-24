@@ -10,7 +10,14 @@
 <style type="text/css">
 /* Minimal mobile tweaks while preserving jemdoc layout */
 @media (max-width: 640px) {
-  #tlayout { width: 100%; }
+  #tlayout, #tlayout tbody, #tlayout tr, #tlayout td {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    overflow-wrap: anywhere;
+  }
+  #layout-menu { white-space: normal; }
+  #layout-menu .menu-item { display: inline-block; margin-right: 8px; }
   .imgtable, .imgtable tr, .imgtable td { display:block; width:100%; }
   .imgtable img { max-width: 160px; height: auto; }
   #layout-menu { width: 100%; }
@@ -63,43 +70,12 @@ Personal Site: <a href="https://yokoxue.github.io/" target="_blank" rel="noopene
 </p>
 </td></tr></table>
 
-<h2>Introduction</h2>
-<p>
-I am currently an associate professor at the School of Intelligent Systems Engineering, Sun Yat-sen University (SYSU). Before joining SYSU, I was a research scientist at the Shenzhen Research Institute of Big Data and an adjunct assistant professor at the School of Data Science at The Chinese University of Hong Kong, Shenzhen. I received my Ph.D. in Electronic and Computer Engineering from the Hong Kong University of Science and Technology (HKUST), and my B.S. in Communication Engineering from Southeast University (Chien‑Shiung Wu Honor College, Advanced Class). My research spans sparse/efficient AI, physically grounded field world models, and AI for mathematical optimization.
-</p>
-
 <h2>Research</h2>
-<p class="tagline">I work on sparse/efficient AI,  World Models (I call it FieldMind）  for electromagnetics/wireless, and learning-based optimization (L2O) for real-world communication and network decisions.</p>
-
-<ul>
-  <li><p><b>wireless World Models (WWM) for Radio Environments</b><br />
-  Physically grounded, data-driven models of radio/EM environments that fuse geometry and materials (BIM, point clouds, maps), contextual signals (vision/language, IMU, GNSS), and RF measurements (sweeps/arrays). We combine neural representations (3DGS/NeRF variants, diffusion/energy models, GNNs, neural operators such as FNO/DeepONet/GNO) with PDE and boundary consistency, constitutive relations, and structured sparsity/low-rank priors. The models support editable inversion, uncertainty quantification, and active re-measurement for localized statistical channel modeling and environment-aware communication.</p></li>
-
-  
-  <li><p><b>Learning-based Optimization (L2O)</b><br />
-  Differentiable, learning-augmented solvers (RL/GNN/neural combinatorial optimization) operating on WM for constrained decisions: UAV sensing plan,  site placement, beam/power/spectrum allocation, routing/formation planning. We pursue feasibility guarantees, learned warm-starts, fast cross-scenario adaptation, and edge/federated execution for real-time, certifiable decisions.</p></li>
-
-  <li><p><b>Sparse and Efficient AI</b><br />
-  Structured sparsity, low-rank, and tensorization across data/features/models/gradients with unified compression/distillation for edge–cloud collaboration and federated training. HW/SW co-acceleration (CPU/GPU/FPGA) enables reliable on-device deployment in wireless applications.</p></li>
-
-  <li><p><b>Explainable artificial intelligence (XAI)</b><br />
-    Characterize the  generalization bound and convergence properties of the AI method using high-dimensional statistics and nonconvex optimization.
-</ul>
-
-
-
+<p>I lead <a href="Group.html">PhiLM Lab</a> at Sun Yat-sen University.
+My research includes wireless channel modeling, network optimization, and sparse signal processing.
+See <a href="research.html">research highlights</a> and <a href="index.html">my current homepage</a>.</p>
 <h2>Current Openings</h2>
-<div class="infoblock">
-<div class="blockcontent">
-<p><i>We recruit Postdoc Fellow/PhD/Master/Research Assistants/Interns with strengths in MATH (optimization/probability/geometry), AI (deep/graph/generative modeling,3DGS/Nerf, and neural operators), or SYSTEMS (C++/CUDA/FPGA/robotics/UAV/wireless). We value curiosity, hands-on ability, reproducibility, and cross-disciplinary collaboration.</i></p>
-</div></div>
-<ul>
-<li><p>Positions: Postdoc Fellow, PhD, Master, Research Assistants (rolling).</p></li>
-<li><p>Application: CV, transcripts, representative work (papers/code/demos/competitions); optional personal site or GitHub.</p></li>
-<li><p>Email subject: <code>Apply-Name-Position-StartTime</code></p></li>
-</ul>
-
-<hr class="sep" />
+<p>See <a href="index.html#openings">prospective research topics and application instructions</a>.</p>
 
 <h2>Selected Recent Publications</h2>
 <ol class="tight">
@@ -144,15 +120,7 @@ I am currently an associate professor at the School of Intelligent Systems Engin
 
 
 
-<h2>Honors and Awards</h2>
-<ul class="tight">
-  <li>Specific Talent, Shenzhen “Pengcheng Peacock Program,” 2023.</li>
-  <li>Postgraduate Studentship, Hong Kong University of Science and Technology (HKUST), 2017.</li>
-  <li>First Prize, Excellent Undergraduate Thesis of Jiangsu Province, 2017 (one of 5 awardees across SEU).</li>
-  <li>Baosteel Scholarship, 2016.</li>
-  <li>Microsoft Research Asia Young Scholar Award, 2015 (one of 32 awardees across Mainland China).</li>
-  <li>RoboCup Kidsize, National Level, 2nd Place, 2015.</li>
-</ul>
+
 
 
 </td>

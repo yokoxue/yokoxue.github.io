@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Research — Ye XUE</title>
+<title>Sparse Representations and Intelligent Optimization — Ye XUE</title>
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -24,93 +24,57 @@
 
 <main class="wrap">
 
-  <h1 class="page-title">Research Areas</h1>
+  <h1 class="page-title">Research</h1>
 
-  <div class="note">
-    <p>
-      <b>PhiLM Lab</b> works toward <em>a more physical AI for a more open world</em>: letting AI understand the
-      physical world beyond shape. Our theme is <b>physical-field reconstruction and learning &times; world
-      models</b>, from physical-field modeling to autonomous decision making. We combine efficient and
-      explainable AI, world models of radio environments (our current focus), and learning-based optimization (L2O)
-      for real-world communication and network decisions. Our goal is <em>interpretable, editable, and
-      deployable</em> methods that connect physics, data, and decision making.
-    </p>
-  </div>
-
-  <h2>Three Directions</h2>
-  <ul class="tight">
-    <li><b>01 Modeling &amp; Generation</b> &mdash; 3D scene representation; physical-field reconstruction and
-      generation, currently centered on wireless RF fields.</li>
-    <li><b>02 Efficient Computing &amp; Deployment</b> &mdash; AI infra, CUDA acceleration and efficient
-      computation; model deployment and inference optimization.</li>
-    <li><b>03 Tasks &amp; Decisions</b> &mdash; learning to optimize, reinforcement learning; planning and
-      execution-policy solving.</li>
+  <h2 id="decisions">Intelligent Decision-Making</h2>
+  <h3>Autonomous Radio Exploration</h3>
+  <ul>
+    <li><a href="publications.html#earms">EARMS · Closed-loop exploration with online 3DGS</a> &middot; <button type="button" class="flight-link" data-view="film">Flight video</button></li>
+  </ul>
+  <h3>Cellular Network Optimization</h3>
+  <ul>
+    <li><a href="publications.html#robust">Robust antenna optimization</a></li>
+    <li><a href="publications.html#pci">5G physical cell ID assignment</a></li>
   </ul>
 
-  <h2>01 Modeling &amp; Generation <span class="tag">3DGS</span><span class="tag">NeRF</span><span class="tag">RF</span></h2>
-  <p>
-    3D scene representation and physical-field reconstruction and generation. <b>Our current focus is the
-    wireless radio-frequency (RF) field</b>: physically grounded, data-driven models of radio environments
-    that fuse geometry and materials (e.g., BIM, point clouds, maps), contextual signals (vision, language,
-    IMU, GNSS), and RF measurements (sweeps, arrays). We combine neural representations (3DGS and NeRF
-    variants, diffusion and energy models, GNNs, neural operators such as FNO, DeepONet, and GNO) with
-    physical consistency, constitutive relations, and structured sparsity or low-rank priors. The models
-    support editable inversion, uncertainty quantification, and active re-measurement for localized
-    statistical channel modeling and environment-aware communication.
-  </p>
-  <ul class="tight">
-    <li>RF radiance fields and Gaussian splatting for radio environments; structured Bayesian inference on graphs</li>
-    <li>PDE and boundary consistency; material priors; calibrated uncertainty with multimodal fusion</li>
-    <li>Geometry / materials plus RF arrays plus contextual signals</li>
+  <h2 id="fields">Physical Field Reconstruction</h2>
+  <h3>Point-Cloud-Assisted Wireless Field Learning</h3>
+  <ul>
+    <li><a href="publications.html#pc-tgs">PC-TGS · Directional channel prediction</a></li>
+    <li><a href="publications.html#radcloudsplat">RadCloudSplat · Radio map extrapolation</a></li>
+    <li><a href="publications.html#mm-lscm">MM-LSCM · Multimodal neural radio radiance fields</a></li>
+  </ul>
+  <p class="code-links"><a href="https://yeehengwang.github.io/Point-Cloud-Assisted-Wireless-Physical-Field-Learning/" target="_blank" rel="noopener">Point-Cloud-Assisted-Wireless-Physical-Field-Learning</a> &nbsp; · &nbsp; Code &nbsp; <a href="https://github.com/chenjiadie/PC-TGS">PC-TGS</a> &nbsp; · &nbsp;
+    <a href="https://github.com/yeehengwang/RadCloudSplat">RadCloudSplat</a> &nbsp; · &nbsp; <a href="https://github.com/yeehengwang/MM-LSCM">MM-LSCM</a></p>
+
+  <h3>Localized Statistical Channel Modeling</h3>
+  <ul>
+    <li><a href="publications.html#multigrid">GNN-based structured Bayesian inference for multi-grid channel modeling (IEEE TWC 2025)</a></li>
+    <li><a href="publications.html#rf-lscm">RF-LSCM</a></li>
+    <li><a href="publications.html#reports">Location recovery for cellular measurement reports</a></li>
   </ul>
 
-  <h2>02 Efficient Computing &amp; Deployment <span class="tag">CUDA</span><span class="tag">Compression</span><span class="tag">FPGA</span></h2>
-  <p>
-    Structured sparsity, low-rank, and tensorization across data, features, models, and gradients, with
-    unified compression and distillation for edge–cloud collaboration and federated training. AI infra and
-    HW/SW co-acceleration (CPU, GPU/CUDA, FPGA) enable efficient inference and reliable on-device deployment
-    of field models and decision policies.
-  </p>
-  <ul class="tight">
-    <li>Structured sparsity and low-rank modeling</li>
-    <li>Compression and distillation for models and gradients</li>
-    <li>Communication-efficient training and adaptation</li>
-    <li>CUDA acceleration, model deployment, and inference optimization</li>
-    <li>Algorithm–system co-design for throughput and energy gains</li>
+  <h2 id="theory">Theory and Methods</h2>
+  <h3>Sparse Signal Processing</h3>
+  <ul>
+    <li><a href="publications.html#dogrot">DogRot · Recovery under severe ill-conditioning</a></li>
+    <li><a href="publications.html#blind-detection">Blind detection in massive MIMO</a></li>
+    <li><a href="publications.html#dictionary">Complete dictionary learning</a></li>
+    <li><a href="publications.html#sparse-coding">Hierarchical Riemannian pursuit</a></li>
+  </ul>
+  <h3>Learn to Optimize</h3>
+  <ul>
+    <li><a href="publications.html#ros">ROS · Max-k-Cut</a></li>
+  </ul>
+  <h3>Distributed and Federated Learning</h3>
+  <ul>
+    <li><a href="publications.html#fedocomp">FedOComp</a></li>
+    <li><a href="publications.html#low-rank">Low-rank model compression</a></li>
   </ul>
 
-  <h3>Explainable AI <span class="tag">Theory</span></h3>
-  <p>
-    Principled interpretability and reliability for the models we deploy: from attribution and concept-based
-    explanations to causal and statistical guarantees.
-  </p>
-  <ul class="tight">
-    <li>Attribution and concept-based explanations; counterfactual and causal probes; manifold learning</li>
-    <li>Generalization and convergence bounds for nonconvex / structured models</li>
-    <li>Risk control with conformal prediction; safety constraints and robust training</li>
-  </ul>
-
-  <h2>03 Tasks &amp; Decisions <span class="tag">L2O</span><span class="tag">GNN</span><span class="tag">RL</span></h2>
-  <p>
-    Learning-based optimization (L2O) and reinforcement learning for planning and execution-policy solving.
-    Differentiable, learning-augmented solvers (RL, GNN, and neural combinatorial optimization) operate on
-    the learned world model for constrained decisions, with feasibility guarantees, learned warm-starts, and
-    fast cross-scenario adaptation.
-  </p>
-  <ul class="tight">
-    <li>UAV sensing plans, site placement; beam, power, and spectrum allocation; routing and formation planning</li>
-    <li>Reinforcement learning for planning and execution-policy solving on the world model</li>
-    <li>Relax–optimize–and–sample; neural projections; constraint satisfaction in deployment</li>
-    <li>Edge and federated execution for real-time, certifiable decisions</li>
-  </ul>
-
-  <h3>From Representation to Decisions <span class="tag">Systems</span></h3>
-  <p>
-    The three directions form one pipeline: world models + sparse/efficient AI + L2O, coupled with
-    algorithm–hardware co-design (C++, CUDA, FPGA; edge and federated) for online decision making. It maps
-    structure across data, algorithms, and architectures into solvers and hardware.
-  </p>
-
+  <p class="more-links"><a href="index.html#selected">Selected work by research area</a> &nbsp; · &nbsp;
+    <a href="publications.html">Full publication list</a> &nbsp; · &nbsp;
+    <a href="index.html#openings">Prospective students</a></p>
 </main>
 
 <footer class="site-footer">
@@ -120,5 +84,12 @@
   </div>
 </footer>
 
+<dialog id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-bar"><strong id="viewer-title"></strong>
+      <form method="dialog"><button aria-label="Close preview" autofocus>×</button></form>
+    </div>
+    <div class="viewer-media"></div>
+  </dialog>
+  <script src="viewer.js" defer></script>
 </body>
 </html>
